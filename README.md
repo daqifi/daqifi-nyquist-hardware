@@ -29,10 +29,11 @@ licence. The licence text is what counts.
 | [DAQiFi Monitor](https://github.com/daqifi/daqifi-monitor) | Long recordings on the device, collected for you and readable from anywhere (beta) |
 | [DAQiFi Core](https://github.com/daqifi/daqifi-core) | The .NET SDK, and an MCP server for AI assistants |
 | [DAQiFi Python](https://github.com/daqifi/daqifi-python-core) | The Python library, with notebooks, Home Assistant and Node-RED |
-| [DAQiFi for LabVIEW](https://github.com/daqifi/daqifi-labview) | VIs for LabVIEW |
+| [DAQiFi for LabVIEW](https://github.com/daqifi/daqifi-labview) | A module for the Python Node, and VIs |
+| [DAQiFi for MATLAB](https://github.com/daqifi/daqifi-matlab) | A MATLAB package to read, record and stream, and to open recordings (beta) |
 | [Nyquist Firmware](https://github.com/daqifi/daqifi-nyquist-firmware) | The firmware that runs on every Nyquist |
 | **Nyquist Hardware** (this repository) | Open schematics |
 
 ---
 
-Made by [DAQiFi](https://daqifi.com/) · [Contact](https://daqifi.com/contact) · [CERN-OHL-W-2.0](LICENSE)
+Made by [DAQiFi](https://daqifi.com/) · [Contact](https://daqifi.com/contact-us/) · [CERN-OHL-W-2.0](LICENSE)
